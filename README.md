@@ -18,7 +18,7 @@ Layouts not yet replaced still come from Arctic Horizon.
 ## Install
 
 1. In Kodi, open Settings, System, Add-ons and turn on **Unknown sources**.
-2. Download `script.forge.helper-0.8.14.zip` from this repository.
+2. Download `script.forge.helper-0.8.15.zip` from this repository.
 3. In Kodi, open Add-ons, **Install from zip file**, and pick that zip.
 4. A setup wizard starts on its own. It installs the skin and the add-ons it needs (including YouTube for trailers), signs you in to Trakt and Premiumize, and configures playback.
 
@@ -26,8 +26,9 @@ The wizard can be reopened any time from Add-ons, Forge Helper, Run setup wizard
 
 ## What is in here
 
-- `repo/` is a Kodi add-on repository. The wizard installs it so the skin and helper update themselves.
-- `script.forge.helper-0.8.14.zip` is the one file you install by hand.
+- Release packages live on the [`releases`](https://github.com/TLH88/forge/tree/releases) branch, which the wizard's repository add-on reads so the skin and helper update themselves. It keeps only the current and previous release, plus small updates that hold just the changed files.
+- `repo/` on this branch only holds the current release, for boxes still on repository add-on 1.0.1 or Forge Helper 0.8.14 and older. It will be removed once those have moved over.
+- `script.forge.helper-0.8.15.zip` is the one file you install by hand.
 
 No accounts or personal settings are included. Everyone signs in with their own.
 
