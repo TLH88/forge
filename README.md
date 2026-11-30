@@ -27,7 +27,7 @@ The wizard can be reopened any time from Add-ons, Forge Helper, Run setup wizard
 ## What is in here
 
 - Release packages live on the [`releases`](https://github.com/TLH88/forge/tree/releases) branch, which the wizard's repository add-on reads so the skin and helper update themselves. It keeps only the current and previous release, plus small updates that hold just the changed files.
-- `repo/` on this branch only holds the current release, for boxes still on repository add-on 1.0.1 or Forge Helper 0.8.14 and older. It will be removed once those have moved over.
+- `repo/` on this branch is frozen at skin 0.3.9 and Forge Helper 0.8.15. It only exists to move boxes on repository add-on 1.0.1 or Forge Helper 0.8.14 and older over to the `releases` branch, and will be removed once they have.
 - `script.forge.helper-0.8.15.zip` is the one file you install by hand.
 
 No accounts or personal settings are included. Everyone signs in with their own.
