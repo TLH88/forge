@@ -1,0 +1,4 @@
+{
+ "script.forge.helper": {"0.8.34": {"from": "0.8.33", "file": "script.forge.helper-0.8.33-0.8.34.patch.zip"}},
+ "skin.forge": {"0.3.16": {"from": "0.3.15", "file": "skin.forge-0.3.15-0.3.16.patch.zip"}}
+}
